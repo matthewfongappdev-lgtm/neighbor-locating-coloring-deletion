@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "How far vertex and edge deletion can change the neighbor-locating chromatic number"
+authors:
+  - family-names: Fong
+    given-names: Matthew
+    affiliation: "Tonbridge School, Tonbridge, UK"
+date-released: 2026-12-19
+version: "1.0.0"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
