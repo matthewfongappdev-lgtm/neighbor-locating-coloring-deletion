@@ -1,5 +1,7 @@
 # How far vertex and edge deletion can change the neighbor-locating chromatic number
 
+Zenodo (permanent record of the note): [doi.org/10.5281/zenodo.25424143](https://doi.org/10.5281/zenodo.25424143)
+
 Note: [PDF](paper/Fong-neighbor-locating-deletion.pdf). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** *On locating and neighbor-locating colorings of sparse graphs*, arXiv:2301.13557, §6, Question 3.
